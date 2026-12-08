@@ -1,0 +1,190 @@
+(footprint "HY-1602F"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "LCD1"
+		(at 2.38135 3.01655 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ca349125-ed69-4f06-893c-d35ea4553b8b")
+		(effects
+			(font
+				(size 1.328928 1.328928)
+				(thickness 0.093472)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "LCD 1602 I2C (SLC1602J, AiP31068L)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fbd240e1-f14e-4a07-bc1d-dad1eb27a1b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8fb7640e-0272-466e-868f-5d86d43a233f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cac9848a-ed45-4891-98b1-bc43a3ecc87f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "Expander, LEDs, LCD, buttons")
+	(sheetfile "io.kicad_sch")
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.46 -2.5)
+		(end 74.54 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e442101-db9f-4e66-998a-cbc449202cbe")
+	)
+	(fp_line
+		(start -5.46 33.5)
+		(end -5.46 -2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19be0eba-72cb-4c7d-ac5d-b3b97886acf3")
+	)
+	(fp_line
+		(start -0.46 3)
+		(end -0.46 28)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "600c4939-2676-49bc-9d55-820c59a1d78a")
+	)
+	(fp_line
+		(start -0.46 3)
+		(end 69.54 3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "065c4185-bfff-46ec-9380-a1db3d03823f")
+	)
+	(fp_line
+		(start -0.46 28)
+		(end 69.54 28)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6ead2d63-d95f-4b47-bc36-76900b0b3a78")
+	)
+	(fp_line
+		(start 69.54 3)
+		(end 69.54 28)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "63608fca-07be-4e2f-aced-5c1d046bc187")
+	)
+	(fp_line
+		(start 74.54 -2.5)
+		(end 74.54 33.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82d4be21-d881-4b46-8d10-f0de6e72677d")
+	)
+	(fp_line
+		(start 74.54 33.5)
+		(end -5.46 33.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00f8e30d-5c10-485c-b592-9d2799d530ab")
+	)
+	(fp_circle
+		(center -2.96 0)
+		(end 0.6093 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0f152f0f-6d44-4480-a37c-2be3645b04b7")
+	)
+	(fp_circle
+		(center -2.96 31)
+		(end 0.6093 31)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2519fdab-f938-49db-80c2-4b9e9feb8469")
+	)
+	(fp_circle
+		(center 72.04 0)
+		(end 75.6135 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "046d3a7f-5c37-4739-a1bc-a7f2fbd76887")
+	)
+	(fp_circle
+		(center 72.04 31)
+		(end 75.6135 31)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c01dca08-da28-45e7-9636-b2db4ac6eff8")
+	)
+	(pad "" np_thru_hole circle
+		(at 72.04 31)
+		(size 2.5 2.5)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d84f35c7-a971-4f09-9c6e-3a49c4ab2c76")
+	)
+	(embedded_fonts no)
+)
