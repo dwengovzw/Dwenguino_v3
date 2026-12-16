@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "dwenguino_jig")(type "KiCad")(uri "${KIPRJMOD}/lib/dwenguino_jig.kicad_sym")(options "")(descr "Dwenguino programming jig symbols"))
+)

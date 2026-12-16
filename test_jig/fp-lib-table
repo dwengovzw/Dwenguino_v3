@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "dwenguino_jig")(type "KiCad")(uri "${KIPRJMOD}/lib/dwenguino_jig.pretty")(options "")(descr "Dwenguino programming jig footprints"))
+)
