@@ -612,6 +612,14 @@
       {
         "netclass": "3V3",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VM"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Power/USB_5V"
       }
     ]
   },

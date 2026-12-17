@@ -9083,10 +9083,6 @@
 		(at 58.42 73.66)
 		(uuid "1c089f74-c760-4fb0-8690-b1beabe4a1f5")
 	)
-	(no_connect
-		(at 93.98 106.68)
-		(uuid "f31527b1-9374-470a-9ade-745eb37e37f2")
-	)
 	(global_label "IO47"
 		(shape bidirectional)
 		(at 25.4 68.58 180)
@@ -11739,5 +11735,39 @@
 			(justify left)
 		)
 		(uuid "caa0b0af-07ad-4558-bc15-1838ef3fa1c7")
+	)
+	(wire
+		(pts
+			(xy 93.98 106.68) (xy 101.6 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c942d6-cf92-4270-9c13-3fd2d0a8e1f6")
+	)
+	(global_label "PD_PG"
+		(shape input)
+		(at 101.6 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfa945ee-8f3d-44ef-863a-a3e99262ce65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 )
