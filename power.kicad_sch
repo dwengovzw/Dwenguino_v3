@@ -6662,7 +6662,7 @@
 				)
 			)
 		)
-		(property "Value" "AO3401A"
+		(property "Value" "AP40P04Q"
 			(at 119.38 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "dwenguino_v3:PDFN3x3-8_PMOS_GSD"
 			(at 119.38 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6683,7 +6683,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b967ce5943ee940b8b6523a2b12838c8.pdf"
 			(at 119.38 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6704,7 +6704,7 @@
 				)
 			)
 		)
-		(property "MPN" "AO3401A"
+		(property "MPN" "AP40P04Q"
 			(at 119.38 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6715,7 +6715,7 @@
 				)
 			)
 		)
-		(property "note" "Reverse-polarity protection"
+		(property "note" "Reverse-polarity protection; -40 V, 13 mOhm, PDFN3x3 (carries the bus-servo current)"
 			(at 119.38 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6726,7 +6726,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15127"
+		(property "LCSC" "C5443650"
 			(at 119.38 63.5 90)
 			(hide yes)
 			(show_name no)

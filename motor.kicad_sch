@@ -10625,4 +10625,593 @@
 			)
 		)
 	)
+	(text "Bus servo port (Feetech / Dynamixel TTL): one-wire UART on IO41, shared with SERVO2"
+		(exclude_from_sim no)
+		(at 147.32 190.5 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0c1b3f00-a02b-4e81-abbc-00fce7d989fd")
+	)
+	(text "Pin order = Feetech 5264 (1 DATA, 2 V+, 3 GND); V+ in the middle like Dynamixel, so a reversed plug only swaps DATA and GND.\nV+ = VIN: the DC-jack voltage after Q1, never USB-C PD. Servo voltage = adapter voltage; IO9 measures it.\nIO41 runs as open-drain UART (TX and RX on the same pin); R34 is the bus pull-up, R35 limits current if a servo drives 5 V.\nSERVO2 mirrors the bus traffic: use SERVO2 or the bus port, not both."
+		(exclude_from_sim no)
+		(at 147.32 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8309880-68cb-4477-a8d1-df538f8cfeb1")
+	)
+	(global_label "IO41"
+		(shape bidirectional)
+		(at 152.4 218.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2be21002-5751-44b6-bbd3-84ab569e895e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.4 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 152.4 218.44) (xy 158.75 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb8bf985-71f4-4c78-b3ce-18290931b65f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 162.56 218.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce978d58-84a2-4feb-8772-39749e709c4d")
+		(property "Reference" "R35"
+			(at 162.56 214.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 162.56 222.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 162.56 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 162.56 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e52f2899-4a68-4004-9cbb-e8bb170e7028")
+		)
+		(pin "2"
+			(uuid "b896bbb1-e513-42f2-951e-713e1496806a")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 166.37 218.44) (xy 182.88 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49762601-8690-45a7-80f7-65e8e7882669")
+	)
+	(junction
+		(at 172.72 218.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acdc448a-5888-4699-a7e6-335a8c7c6338")
+	)
+	(label "BUS_DATA"
+		(at 173.99 218.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05a1e372-409d-4d81-9620-ae83028e5cce")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 172.72 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "786fb7cc-7a2c-4b7a-955c-6b12e7374d2d")
+		(property "Reference" "R34"
+			(at 175.26 209.54999999999998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 175.26 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 172.72 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4190"
+			(at 172.72 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bac1c68-09a1-4b7a-ba61-7daf9c4a4148")
+		)
+		(pin "2"
+			(uuid "da91746b-5214-4949-b6fc-e52bdce80c9e")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172.72 214.63) (xy 172.72 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec01469-e900-411a-9257-b41c0f4dbebd")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 172.72 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ab6fb80f-b7b4-486f-a551-826f2d1c401d")
+		(property "Reference" "#PWR05050"
+			(at 172.72 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 172.72 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86f45322-58ad-424c-bc0e-f541164e622e")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "#PWR05050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "VIN"
+		(shape passive)
+		(at 177.8 220.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8f74e27-bda5-45b4-a01a-cc465d7141e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 220.98) (xy 182.88 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b98e5250-d43e-4524-b86e-18d693e8d2e1")
+	)
+	(wire
+		(pts
+			(xy 182.88 223.52) (xy 180.34 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d220b8-5ed3-49b0-a83e-a8b62fcc22b1")
+	)
+	(wire
+		(pts
+			(xy 180.34 223.52) (xy 180.34 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b27535c-99ef-40de-85e1-b007ef2f5112")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 180.34 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c6d47e49-f3f6-4e31-94d7-dad17a7e01cd")
+		(property "Reference" "#PWR05051"
+			(at 180.34 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 180.34 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6010903d-daf3-4932-b552-c746df4acff8")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "#PWR05051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 187.96 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20cf91f5-5265-4fa5-a5bb-ebeea910f6e5")
+		(property "Reference" "J13"
+			(at 190.5 219.70999999999998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BUS SERVO (HC-5264-3A)"
+			(at 190.5 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical"
+			(at 187.96 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2845815"
+			(at 187.96 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HC-5264-3A"
+			(at 187.96 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2df4ecf5-4d4c-469b-8d77-32ae4ced4699")
+		)
+		(pin "2"
+			(uuid "460241c3-7278-4dc8-ba6e-3aaaf7ce0be3")
+		)
+		(pin "3"
+			(uuid "2b8cc8f0-8cf9-4783-9eab-383f0051b050")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
