@@ -9309,7 +9309,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CH224A"
+		(property "Value" "CH224Q"
 			(at 182.88 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9320,7 +9320,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "dwenguino_v3:ESSOP-10_3.9x4.9mm_P1mm_EP2x2.3mm"
+		(property "Footprint" "dwenguino_v3:WCH_DFN-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm"
 			(at 175.26 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9353,7 +9353,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C42459160"
+		(property "LCSC" "C46061833"
 			(at 175.26 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9364,7 +9364,7 @@
 				)
 			)
 		)
-		(property "MPN" "CH224A"
+		(property "MPN" "CH224Q"
 			(at 175.26 60.96 0)
 			(hide yes)
 			(show_name no)
