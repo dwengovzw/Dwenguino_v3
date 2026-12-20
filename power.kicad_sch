@@ -10624,7 +10624,7 @@
 		)
 		(uuid "fbf76d01-45ef-4ebb-858e-963309477e8d")
 	)
-	(text "USB 5 V into the 5 V rail: U13 cuts VBUS above 5.95 V (USB-PD 9-20 V), Q4 blocks back-feed"
+	(text "USB 5 V into the 5 V rail: U13 cuts VBUS above 5.95 V (USB-PD 9 V), Q4 blocks back-feed"
 		(exclude_from_sim no)
 		(at 96.52 165.1 0)
 		(effects

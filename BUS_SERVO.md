@@ -95,7 +95,7 @@ What this means for the board:
   - All 16 XL9555 pins are used too. P10–P12 only go to the EXP header.
 - **UARTs.** The ESP32-S3 has 3 UARTs. UART0 is the UART header; UART1 and UART2 are free, and the GPIO matrix can route them to any pins.
 - **Power.**
-  - VM is the diode-OR of the jack and USB-C PD. PD is fixed at 20 V by R33 = 120 k.
+  - VM is the diode-OR of the jack and USB-C PD. PD was fixed at 20 V by R33 = 120 k when this was written; since the motor-current branch it is **9 V** (R33 = 6.8 k), marked "USB 9V MAX" on the silkscreen. 9 V is still above the 8.4 V maximum of 7.4 V servos, so the port stays on VIN.
   - D12/D13 (K34, 3 A) and F1 (3 A) limit the shared supply to about 3 A.
   - The input voltage is already measured on IO9 (divider R5/R6).
 - **Space.** The board is full. The right edge holds SW1, both motor terminals and SERVO1/2. The LCD covers part of the top side.

@@ -8782,7 +8782,7 @@
 			)
 		)
 	)
-	(text "USB-C: PD sink U14 (asks for 20 V, laptops stay at 5 V), ESD protection, 3 A fuse"
+	(text "USB-C: PD sink U14 (asks for 9 V, max 9 V; plain 5 V chargers stay at 5 V), ESD protection, 3 A fuse"
 		(exclude_from_sim no)
 		(at 22.86 33.02 0)
 		(effects
@@ -9794,7 +9794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "120k"
+		(property "Value" "6.8k"
 			(at 193.04 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9838,7 +9838,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25808"
+		(property "LCSC" "C23212"
 			(at 190.5 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10018,7 +10018,7 @@
 			)
 		)
 	)
-	(text "R33 = 120k: U14 asks the charger for 20 V."
+	(text "R33 = 6.8k: U14 asks the charger for 9 V (offered by every PD charger above 15 W and by QC chargers)."
 		(exclude_from_sim no)
 		(at 139.7 81.28 0)
 		(effects
