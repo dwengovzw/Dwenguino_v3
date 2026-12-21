@@ -45,3 +45,5 @@ with open(O + 'CPL-JLCPCB.csv', 'w', newline='') as f:
 print(len(groups), 'BOM lines,', len(cpl), 'placements')
 EOF
 (cd $O/gerber && zip -q ../dwenguino_v3_gerbers.zip *.g* *.drl -x '*.gbrjob') && unzip -l $O/dwenguino_v3_gerbers.zip | tail -1
+# CE / RoHS order options (see CE_NOTES.md): these are not in the files, set them on the JLC order page
+echo "JLC order: surface finish LeadFree HASL or ENIG (RoHS); Remove Order Number = Specify a location (prints the batch code at 'JLCJLCJLCJLC' on the back)"

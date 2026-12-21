@@ -21,21 +21,22 @@ One-wire half-duplex TTL port, Waveshare style, powered straight from VIN.
   mirrors bus traffic; don't use SERVO2 and the bus port at the same time). Firmware runs the UART
   with TX = RX = IO41, open-drain. Arduino-ESP32 does this when the RX pin equals the TX pin; in ESP-IDF
   use `GPIO_MODE_INPUT_OUTPUT_OD`. Discard the echo of your own bytes.
-- **V+ = VIN:** the DC-jack voltage after SW1 and Q1, so the servo voltage is whatever adapter is
+- **V+ = VIN:** the DC-jack voltage after the Q7/Q1 power switch, so the servo voltage is whatever adapter is
   plugged in (e.g. 7.4 V for ST3215, 12 V for STS/SCS 12 V servos). USB-C PD does **not** reach the
   port: D12 blocks it, which is intended. VIN is already sensed on IO9, so firmware can refuse to
   move servos at the wrong voltage. Silkscreen next to the socket says `BUS V+=VIN`.
 - **Current path for larger servos:**
-  - Q1 is now the PDFN3x3 part.
-  - J1 → SW1 has a 2 mm B.Cu track in parallel with the old In2 track.
-  - SW1 → Q1 drain: 1.5 mm B.Cu track, two 0.8/0.4 vias, then a 1.5 mm F.Cu stub onto the drain pad.
-  - Q1 source → VIN: 2.0 mm F.Cu trunk at y = 90.4 from C1/D1 past Q1 source and D2 (TVS) to D12.
+  - The power switch was reworked in the final review: SW1 now switches the gates of the PMOS pair
+    Q7 + Q1 (AP40P04Q, PDFN3x3, back-to-back, common source VIN_X) instead of carrying the current.
+  - J1 → Q7 drain: 2 mm F.Cu. Q7/Q1 sources are joined by a 1 mm strap plus a via. Q1 drain → VIN:
+    2 mm F.Cu down to the VIN trunk at y = 90.4.
+  - VIN trunk: 2.0 mm F.Cu from C1/D1 past D2 (TVS) to D12 (SS54).
   - VIN → socket: three vias from that trunk into the `PWR_VIN_TO_BUS_In2` pour (at least 3.5 mm
     wide, ~170 mm²). Along the right edge it is joined by `PWR_VIN_TO_BUS_F` and `PWR_VIN_TO_BUS_B`
     strips, stitched with five vias at x = 191.1, down to BUS pin 2. A note on Cmts.User marks them.
   - Pours are used here because the inner layer is only 0.5 oz; a track there would be the bottleneck.
-  - **Limit: about 3 A in total.** Both SW1 (K3-1391B-51) and the 5264 socket are rated 3 A. Above
-    that, replace SW1 and use a screw terminal.
+  - **Limit: about 3 A, set by the 5264 socket.** SW1 no longer carries load current, and the MOSFETs
+    are good for well over 10 A.
 - **Layout changes:**
   - The motor screw terminals moved up 3.2 mm and SERVO1/SERVO2 moved down 2.54 mm to make room
     for the socket; their tracks were re-routed.
@@ -60,7 +61,7 @@ To check on the first boards:
 - Check Q1's rotation in JLC's assembly preview (PDFN pin 1 marker).
 - Check the 5264 pin-1 orientation against a real Feetech/Waveshare cable. A mismatch only swaps
   DATA and GND, but then the cable needs re-pinning.
-- Run a servo at full stall and check Q1 / SW1 temperature.
+- Run a servo at full stall and check Q7 / Q1 temperature.
 
 ## 1. What the servos expect
 
