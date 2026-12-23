@@ -12364,7 +12364,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SD05"
+		(property "Value" "PESD5V0S1BA"
 			(at 157.48 223.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12407,7 +12407,7 @@
 				)
 			)
 		)
-		(property "MPN" "SD05"
+		(property "MPN" "PESD5V0S1BA-ES"
 			(at 154.94 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -12418,7 +12418,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C502527"
+		(property "LCSC" "C5180216"
 			(at 154.94 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -13250,5 +13250,317 @@
 			(justify left bottom)
 		)
 		(uuid "47f70e9b-c5ce-4c9f-9227-edaca46e904d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa7f7f28-e598-4507-aa68-5717b500f5e7")
+		(property "Reference" "R42"
+			(at 48.26 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 48.26 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f040e11c-b7df-4dbd-80b5-b4b6e7a48e01")
+		)
+		(pin "2"
+			(uuid "43fc92c5-6286-4681-aacc-b7712c371717")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da9eb0d6-5aef-4146-b364-0b2b01cb4e35")
+		(property "Reference" "#PWR09001"
+			(at 50.8 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a453c9e-1478-4875-8881-f7730b5e5920")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/91a422b8-24a0-5ff9-bcb5-43bed94ff08b"
+					(reference "#PWR09001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 175.26) (xy 50.8 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da1a4c5c-3a32-4c92-be7a-e8546d329df7")
+	)
+	(junction
+		(at 50.8 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc153fbc-c6b4-45ef-8a2e-e1a2130d481f")
+	)
+	(text "Component guide: what each part does"
+		(exclude_from_sim no)
+		(at 330 35 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "21a5da24-a9b0-4e79-81cb-6cbe53f9ae95")
+	)
+	(text "Motor supply VM"
+		(exclude_from_sim no)
+		(at 330 40 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "36e2d0f9-378c-453d-8853-ceb88badb2b0")
+	)
+	(text "D12 (SS54): Schottky diode from the adapter (VIN) to VM.\nD13 (SS54): Schottky diode from USB (VBUS_F) to VM. D12 and D13\n      together pick the higher source and stop one source from feeding\n      the other.\nC21, C26, C39: 10 uF capacitors on VM. Local energy store for the\n      motor current pulses.\nC22, C33: 100 nF capacitors at the VM pins of U9/U12. Filter the fast\n      switching edges."
+		(exclude_from_sim no)
+		(at 330 42.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "98427290-7ae6-4451-b38b-57a200de3bf6")
+	)
+	(text "Motor drivers"
+		(exclude_from_sim no)
+		(at 330 61.730000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e3076e3a-308f-4014-bd7f-cb18cc893842")
+	)
+	(text "U9, U12 (DRV8876): H-bridge motor drivers, one per motor. EN\n      (IO45/IO46) is the PWM speed signal, PH (from the IO expander)\n      is the direction. Built-in current limit and over-temperature\n      protection.\nC29, C31: Charge-pump storage capacitors (VCP to VM). Hold the higher\n      gate voltage for the upper transistors.\nC30, C32 (22n): Charge-pump flying capacitors (CPH to CPL).\nR20 (10k): Pull-up on nSLEEP: the drivers are always awake.\nR21 (10k): Pull-up on the shared nFAULT line. A driver pulls it low on\n      over-current or over-temperature; read through the IO expander.\nR31, R32 (1.8k): Current-sense resistors on IPROPI. The driver outputs\n      1 mA per amp of motor current, so 1.8k gives 1.8 V per amp. They\n      also set the current limit to 1.83 A.\nR37, C37 / R38, C38: Filters between IPROPI and the ESP32 ADC pins IO8\n      / IO10. Smooth the PWM ripple so the motor current can be read.\n      220k also keeps the pins usable for other things on the header.\nJ4, J12: Screw terminals for motor 1 and motor 2."
+		(exclude_from_sim no)
+		(at 330 64.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "60427186-43ac-4e74-aaaf-6d589bf84cd4")
+	)
+	(text "Servo outputs"
+		(exclude_from_sim no)
+		(at 330 102.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5b204512-5abd-43bd-ae69-abb0289f2cef")
+	)
+	(text "U10, U11: Level shifters (74AHCT1G125). Turn the 3.3 V servo signal of\n      the ESP32 (IO40, IO41) into the 5 V signal servos expect.\nC24, C25: Decoupling capacitors of U10 / U11.\nR42 (10k): Pull-down on IO40. Keeps the SERVO1 signal low while the\n      ESP32 is in reset, so the servo does not twitch.\nF2 (2 A): Self-resetting fuse for the servo supply. Taken from the\n      buck output before D14, so servo peaks do not dip the logic 5 V.\nC23, C41 (22u): Buffer capacitors on the servo supply for the short\n      current peaks when a servo starts moving.\nD18, D19: ESD clamps on the servo signal pins, which users touch.\nJ5, J6: Servo headers: signal, 5 V, GND. A WS2812 LED strip can also\n      be connected here."
+		(exclude_from_sim no)
+		(at 330 104.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2891e041-8d1c-4b42-8642-1fa36c95980b")
+	)
+	(text "Bus servo port"
+		(exclude_from_sim no)
+		(at 330 132.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "823ee26a-b260-45fb-ab46-5b765d4b5833")
+	)
+	(text "J13: Socket for serial bus servos (Feetech / Dynamixel TTL): data, V+\n      = adapter voltage VIN, GND.\nR35 (330): Series resistor in the data line. Limits the current if the\n      ESP32 and a servo drive the line at the same time.\nR34 (2.2k): Pull-up of the one-wire data line to 3.3 V. The line idles\n      high; either side pulls it low to send.\nD17: Low-capacitance ESD clamp on IO41, so the line stays fast enough\n      for 1 Mbaud."
+		(exclude_from_sim no)
+		(at 330 134.76999999999998 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "30684582-6bf2-4a3c-acff-7e252bcf9aac")
+	)
+	(text "Buzzer"
+		(exclude_from_sim no)
+		(at 330 153.82999999999998 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c1aeb30d-86ed-4e79-becf-c1ce119499d9")
+	)
+	(text "BZ1: Passive buzzer. Makes sound when driven with a tone (PWM) on\n      IO42.\nJP1: Jumper in the buzzer supply. Remove it to silence the buzzer.\nQ3 (SS8050): Transistor switch. The ESP32 pin cannot supply the buzzer\n      current itself.\nR22 (1k): Base resistor of Q3. Limits the current out of IO42.\nR40 (10k): Keeps Q3 off while IO42 is not driven (boot, reset).\nD3 (1N4148W): Flyback diode across the buzzer coil. Catches the\n      voltage spike when Q3 switches off."
+		(exclude_from_sim no)
+		(at 330 156.49999999999997 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d9d7925f-a06c-4f5e-8630-68fb4c0839ca")
 	)
 	)

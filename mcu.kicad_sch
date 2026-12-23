@@ -10018,7 +10018,7 @@
 			)
 		)
 	)
-	(text "R33 = 6.8k: U14 asks the charger for 9 V (offered by every PD charger above 15 W and by QC chargers)."
+	(text "R33 = 6.8k: U14 asks the charger for 9 V (offered by every PD charger above 15 W; Quick Charge-only chargers stay at 5 V)."
 		(exclude_from_sim no)
 		(at 139.7 81.28 0)
 		(effects
@@ -10050,5 +10050,260 @@
 			(justify left)
 		)
 		(uuid "7e749b22-2d00-4d2f-9b86-c15d42c5a8cd")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c59f8c8-543c-4ffb-b45c-c07779f67ec6")
+		(property "Reference" "C42"
+			(at 50.04 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 50.04 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 53.34 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1419eeaf-3d91-47ec-a0cc-1414c4c35a0f")
+		)
+		(pin "2"
+			(uuid "ae2fbe73-748f-463f-a0d8-75a37fd2653f")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/da6a342a-5091-5d6a-b7a7-b041927c8fbc"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7c11ba9-5e80-4be4-be4a-bcbaa49002f7")
+		(property "Reference" "#PWR09002"
+			(at 53.34 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80c32c6e-febb-4754-85fa-8e49a5b0028c")
+		)
+		(instances
+			(project "dwenguino_v3"
+				(path "/c980ec0a-7291-5b4a-9a35-d96302ed5413/da6a342a-5091-5d6a-b7a7-b041927c8fbc"
+					(reference "#PWR09002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 53.34 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71b7dd19-6a84-4dc9-a85c-7e16a7025909")
+	)
+	(text "Component guide: what each part does"
+		(exclude_from_sim no)
+		(at 265 35 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a9a3d7e8-2a8c-4160-a660-ab8e5108a83e")
+	)
+	(text "USB-C connector and USB power delivery"
+		(exclude_from_sim no)
+		(at 265 40 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0cdd7782-f85c-44e2-951b-7b815ac1c422")
+	)
+	(text "J3: USB-C socket: programming, serial monitor and power.\nF1 (3 A): Self-resetting fuse in the USB supply line. Protects the cable and charger if something on the board shorts.\nU6 (USBLC6-2): ESD protection for the two USB data lines. Diverts static discharges to ground before they reach the\n      ESP32.\nC17, C34: Capacitors on the fused USB supply VBUS_F. Kept small on purpose: USB allows at most 10 uF at plug-in.\nU14 (CH224Q): USB Power Delivery controller. Talks to a PD charger over the CC lines and asks for 9 V, so the motors\n      get more than 5 V. A normal 5 V charger or a laptop simply stays at 5 V. PG goes low when 9 V was granted.\nR33 (6.8k): Configuration resistor of U14. Its value selects which voltage is requested: 6.8k = 9 V."
+		(exclude_from_sim no)
+		(at 265 42.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a3ea0ed4-2a8d-4aed-b725-0279363b7802")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 265 61.730000000000004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "73c7e336-e05b-437f-9047-7149ed372adf")
+	)
+	(text "U5: ESP32-S3-MINI-1 module: dual-core processor, 8 MB flash, WiFi and Bluetooth with built-in antenna, native USB.\nC13, C14, C15: Decoupling capacitors on the 3.3 V pin of the module. Deliver the short current peaks of the radio and\n      the processor.\nR7, C16: Reset circuit. R7 pulls EN high (run); C16 delays this at power-up so the ESP32 starts only when 3.3 V is\n      stable.\nC42 (100n): Small extra capacitor on EN right at the module pin. Stops motor noise or static from causing a false\n      reset.\nR8 (10k): Pull-up on IO0. IO0 high at reset = start the program; held low by the C button = enter the bootloader."
+		(exclude_from_sim no)
+		(at 265 64.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "34e32ef3-ecc2-48d1-aca3-4dcad920dd29")
+	)
+	(text "Test pads (bottom side, for the pogo-pin test jig)"
+		(exclude_from_sim no)
+		(at 265 83.46000000000001 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d11755b6-d05c-4ce7-83ee-c5bce44ffa7c")
+	)
+	(text "TP1, TP2: EN and IO0: let the jig reset the board and force it into bootloader mode.\nTP3, TP4: UART TX (IO43) and RX (IO44): serial programming and test output.\nTP5, TP6: GND and 5 V: the jig powers the board through these."
+		(exclude_from_sim no)
+		(at 265 86.13000000000001 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0be4aa61-078a-4099-a92a-1d6c620d780d")
 	)
 )

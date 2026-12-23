@@ -5436,7 +5436,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 236.474 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5479,7 +5479,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25804"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5603,7 +5603,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 236.474 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5646,7 +5646,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C21190"
 			(at 238.76 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7747,16 +7747,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 60.96) (xy 154.94 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3c7c659-071e-4e99-948f-400dc5c7bb7c")
-	)
-	(wire
-		(pts
 			(xy 170.18 60.96) (xy 170.18 63.5)
 		)
 		(stroke
@@ -8388,12 +8378,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "20c75717-4a9a-4f7a-906d-b1651f212caa")
-	)
-	(junction
-		(at 154.94 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de5524af-b20f-4447-b43b-e1990f9b8bb9")
 	)
 	(junction
 		(at 167.64 132.08)
@@ -11900,7 +11884,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 121.92 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11944,7 +11928,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C31850"
 			(at 119.38 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -13546,5 +13530,133 @@
 			(justify left bottom)
 		)
 		(uuid "d1755567-529a-4de7-8eca-c642dd093fcc")
+	)
+	(global_label "VM"
+		(shape passive)
+		(at 154.94 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2945adea-98c6-4325-ac6e-2dd8aa8f59c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(text "Component guide: what each part does"
+		(exclude_from_sim no)
+		(at 285 35 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a1ccde4c-17ea-4b4e-8ddb-a1c0c0bd726c")
+	)
+	(text "Input from the DC jack"
+		(exclude_from_sim no)
+		(at 285 40 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "26d152fa-db88-41cc-8fbe-eebfb786869f")
+	)
+	(text "J1: DC barrel jack 5.5 x 2.0 mm, centre positive. 6 to 24 V regulated adapter (26 V maximum).\nF4 (3 A): Self-resetting fuse. Limits the current if a battery pack or a too-strong adapter is plugged\n      in.\nQ7, Q1: Two P-channel MOSFETs back to back. Together they are the power switch and the reverse-polarity\n      protection: with a wrong plug or with SW1 off, no current flows in either direction.\nR39 (100k): Pulls the MOSFET gates to their sources, so Q7/Q1 stay off until SW1 pulls the gates down.\nD1 (10 V zener): Limits the gate voltage of Q7/Q1 to 10 V, so a 24 V input cannot damage the gates (max\n      20 V).\nR1 (10k): Connects the gates to SW1. Together with R39 it sets the gate voltage and limits the current\n      through D1.\nSW1: Power slide switch. It only switches the 1-2 mA gate current, not the load current, so it can be\n      small.\nC1 (47u 35V): Bulk capacitor on VIN. Damps the voltage spike when the adapter is plugged in and supports\n      the bus-servo port.\nD2 (SMBJ26A): Surge clamp (TVS diode) on the motor rail VM. Conducts above about 29 V and absorbs spikes\n      from motors and from the adapter (through D12).\nF3 (1.1 A), J2: J2 passes the adapter voltage VIN to expansion boards. F3 is its self-resetting fuse.\nR5, R6, C12: Voltage divider (1/11) and filter. Lets the ESP32 measure the adapter voltage on IO9:\n      V_adapter = 11 x V_IO9."
+		(exclude_from_sim no)
+		(at 285 42.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f01454a0-b1c0-4006-b9de-ce9114a412e8")
+	)
+	(text "5 V buck converter"
+		(exclude_from_sim no)
+		(at 285 84.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a6b00aae-6f76-4a67-8e98-62929ad42119")
+	)
+	(text "U1 (AP63301): Step-down switching regulator. Makes 5.28 V (up to 3 A) from the motor rail VM (6-24 V)\n      with little heat.\nC2, C3, C4: Input capacitors of U1. Deliver the fast current pulses the regulator draws; must sit right\n      next to U1.\nC5 (100n): Bootstrap capacitor. Gives U1 the extra voltage it needs to drive its internal high-side\n      switch.\nL1 (4.7 uH): Power inductor. Stores energy each switching cycle and smooths the switched voltage into a\n      steady current.\nC6, C7 (22u): Output capacitors of the buck. Smooth the 5 V (net 5V_BUCK) and feed the servo supply.\nR41, R27: Feedback divider. Sets the output voltage: 0.8 V x (1 + 56k/10k) = 5.28 V.\nC40 (100p): Feed-forward capacitor across R41. Makes the regulator react faster to load steps (servos)."
+		(exclude_from_sim no)
+		(at 285 87.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a373a5f3-da2b-40f5-8de1-a0fdd42ad6f9")
+	)
+	(text "5 V rail and 3.3 V"
+		(exclude_from_sim no)
+		(at 285 112.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f26954ad-e15b-46ed-99be-1f64eb04ced5")
+	)
+	(text "D14 (SS54): Schottky diode from the buck to +5V. Stops USB 5 V from flowing back into the buck. Costs\n      about 0.3 V.\nC8, C9, C10: Buffer capacitors on the +5V rail (LCD, servo buffers, 3.3 V regulator input).\nR4, LD8: Green power LED with its series resistor. On when +5V is present.\nU4 (AP2114HA-3.3): Linear regulator. Makes the 3.3 V for the ESP32 and all logic from +5V (up to 1 A).\nC11 (22u): Output capacitor of U4. Needed for stability and for the WiFi current peaks of the ESP32."
+		(exclude_from_sim no)
+		(at 285 115.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "367dfc0a-7c26-4f79-8272-9ef1b45118fd")
+	)
+	(text "USB 5 V path"
+		(exclude_from_sim no)
+		(at 285 130.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ddc69722-9b4e-4ee5-b417-047a07c5110a")
+	)
+	(text "U13 (AW32901): Protected load switch for USB power. Passes VBUS only when it is below 5.95 V, so the 9 V\n      from a USB-PD charger never reaches the 5 V rail. Switched off when the DC jack is used.\nQ4 (AO3401A): P-channel MOSFET between USB_5V and +5V. On only when U13 reports good USB power (ACOK\n      low). Blocks current from +5V back into the USB port.\nR28 (100k): Pull-up on ACOK. Keeps Q4 off whenever U13 is not actively reporting good power.\nC27, C28: Input and output capacitors of U13.\nR29, R30: Divider from VIN to the enable pin of U13. With an adapter plugged in the pin goes high and\n      U13 switches the USB path off.\nD15 (5.1 V zener): Limits the enable pin of U13 to 5.1 V (its maximum is 6 V) when the adapter is 24 V.\nD16 (SMF15A): Surge clamp on the USB supply, behind fuse F1. Absorbs plug-in spikes and static\n      discharges."
+		(exclude_from_sim no)
+		(at 285 132.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6b003a71-d1e6-4e0f-b946-c2b8b2e06284")
 	)
 	)

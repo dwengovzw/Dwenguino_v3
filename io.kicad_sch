@@ -14582,4 +14582,108 @@
 		)
 		(uuid "8e2130de-3c05-4adb-b041-89024b0d4b1c")
 	)
+	(text "Component guide: what each part does"
+		(exclude_from_sim no)
+		(at 328 160 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0d0792df-6d18-4737-abda-8167ddfcc3bb")
+	)
+	(text "IO expander and LEDs"
+		(exclude_from_sim no)
+		(at 328 165 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "9c7597bc-003f-49ef-888f-a61564737acc")
+	)
+	(text "U7 (XL9555): 16-pin I2C IO expander (address 0x20). Drives the 8 LEDs,\n      motor direction and LCD backlight, and reads motor fault and USB-PD\n      status. Saves ESP32 pins.\nC18 (100n): Decoupling capacitor of U7.\nR11, R12 (4.7k): Pull-ups of the internal I2C bus (IO47 SDA, IO48 SCL).\nLD0-LD7: Eight red user LEDs.\nRN1, RN2 (330): Series resistors of the LEDs: set the LED current to about\n      4 mA.\nLD13: RGB LED, driven directly by IO12 (red), IO6 (green), IO13 (blue).\nR13, R25, R26: Series resistors of the RGB LED, chosen per colour for\n      similar brightness."
+		(exclude_from_sim no)
+		(at 328 167.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "cc305590-d3db-4069-ae4f-93bd7a50e22f")
+	)
+	(text "Buttons"
+		(exclude_from_sim no)
+		(at 328 192.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f1b47316-9062-481a-8daa-176214cec622")
+	)
+	(text "SW4-SW7: Direction buttons N, E, S, W. Pressed = pin low. S also starts\n      the UF2 bootloader at reset.\nRN3 (10k): Pull-ups: a released button reads high.\nRN13 (1k): Series resistors. Protect the ESP32 if a pin is set as output\n      while the button is pressed (the pins are shared with the header).\nSW2: RESET button: pulls EN low.\nSW3: Centre button C, also BOOT: hold it during reset to enter the ROM\n      bootloader.\nD20, D21: ESD clamps on the button lines (the metal button tops are\n      touched)."
+		(exclude_from_sim no)
+		(at 328 195.60999999999999 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b6f1143-ff6f-44e7-85cf-60d13a20444c")
+	)
+	(text "LCD"
+		(exclude_from_sim no)
+		(at 328 218.80999999999997 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "25566e08-af78-426f-af24-3a1c11a104d3")
+	)
+	(text "J10, J11, LCD1: Sockets for the 16x2 character LCD module with I2C\n      interface. The module itself is plugged in, not soldered.\nQ5, Q6 (2N7002): I2C level shifters between the 3.3 V bus of the ESP32 and\n      the 5 V bus of the LCD.\nR15, R16 (4.7k): Pull-ups on the 5 V side of the level shifters.\nC20 (100n): Decoupling capacitor of the LCD supply.\nQ2, R19: Transistor switch for the LCD backlight with its base resistor,\n      controlled by expander pin P13.\nR18 (10): Series resistor in the backlight current path."
+		(exclude_from_sim no)
+		(at 328 221.47999999999996 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b1fa0812-bd9b-46eb-a866-7fe26e37685b")
+	)
+	(text "Motion sensor"
+		(exclude_from_sim no)
+		(at 328 242.60999999999996 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f4763080-0311-4dca-9d39-35feba52bb8c")
+	)
+	(text "U15 (LSM6DS3TR-C): Accelerometer + gyroscope on the internal I2C bus\n      (address 0x6A).\nC35, C36: Decoupling capacitors of U15.\nR36 (10k): Connects the sensor interrupt to IO21. Limits the current so a\n      header pin driving IO21 always wins."
+		(exclude_from_sim no)
+		(at 328 245.27999999999994 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "71880cfa-212e-461b-a73f-29a487103e33")
+	)
 	)

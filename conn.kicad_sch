@@ -12565,4 +12565,39 @@
 			)
 		)
 	)
+	(text "Component guide: what each part does"
+		(exclude_from_sim no)
+		(at 215 238 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "81f9d52e-05cf-4079-b298-993c7c5b7ea4")
+	)
+	(text "Expansion header and connectors"
+		(exclude_from_sim no)
+		(at 215 243 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "010941d6-dbfa-46c5-90bf-cedaf8c2bae3")
+	)
+	(text "J7: 2x20 expansion header: nearly all ESP32 pins, 5 V, 3.3 V and GND. Same pin order as the back-side silkscreen.\nRN4-RN12 (330): Series resistor in every header signal. Limits the current when a pin is shorted or two outputs fight, and helps the ESD diodes. 3.3 V\n      logic only.\nD4-D11 (SRV05-4): ESD protection arrays, 4 lines each. Divert static discharges on the header pins to 3.3 V / GND before they reach the ESP32.\nJ8: UART header (5 V, GND, TX, RX), for example for a serial module. Shares EXP33/EXP35.\nJ9: Qwiic / STEMMA QT socket for plug-in I2C sensors (3.3 V, IO35 SDA, IO34 SCL).\nR23, R24 (4.7k): Pull-ups of the external I2C bus on the Qwiic socket.\nH1-H4: M3 mounting holes."
+		(exclude_from_sim no)
+		(at 215 245.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ae723841-cf9e-4194-952a-9f03bf8f148b")
+	)
 	)

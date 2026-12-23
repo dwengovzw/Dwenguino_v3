@@ -67,8 +67,8 @@ terminals, the BUS socket and both servo headers. The options are:
 
 ## USB-C PD at 9 V (also on this branch)
 
-- R33 is now 6.8 kΩ (C23212, was 120 kΩ), so the CH224A asks the charger for **9 V** instead of 20 V.
-  - Every USB-PD charger above 15 W offers 9 V, and so do Quick Charge chargers.
+- R33 is now 6.8 kΩ (C23212, was 120 kΩ), so the CH224Q asks the charger for **9 V** instead of 20 V.
+  - Every USB-PD charger above 15 W offers 9 V. Quick Charge-only chargers stay at 5 V: the CH224Q data pins are not connected, so only PD (over CC) is negotiated.
   - Plain 5 V chargers stay at 5 V.
 - After the D13 Schottky (SS54) VM is about 8.6 V. That is fine for 6 V and 9 V motors, and 12 V motors run at about 70 % speed.
 - Use the barrel jack for 12 V or 24 V loads such as LED strips.
@@ -93,7 +93,7 @@ terminals, the BUS socket and both servo headers. The options are:
   - It is not meant as a power input.
 - **Schottkys.** D12/D13/D14 are SS54 (5 A, SMA, basic part). The old parts were rated 3 A or less.
 - **VBUS TVS.** D16 SMF15A (SOD-123FL, C2943843) clamps VBUS_F.
-  - This protects the CH224A/AW32901 path against hot-plug spikes.
+  - This protects the CH224Q/AW32901 path against hot-plug spikes.
   - The SMF package was chosen over SMAJ15A to save space.
 - **ESD.** D11 SRV05-4 spare channels now protect expander pins P10/P11/P12 (on the expander side of RN8/RN9).
   - D17 SD05 protects the BUS data line IO41.
@@ -140,3 +140,12 @@ terminals, the BUS socket and both servo headers. The options are:
   - SRV05-4 on the four direction buttons (D20).
 - **Silkscreen:** input ratings on both sides, plus a CE / WEEE / manufacturer / batch block on the back.
 - **Details:** JLC order options and the draft manual safety text are in `CE_NOTES.md`.
+
+## Review fixes (22 Dec 2026)
+
+- **D2 (SMBJ26A) now clamps VM** instead of VIN, so energy the motors push back is clamped behind D12. VIN surges still reach it through D12.
+- **R5/R6 are 10 kΩ/1 kΩ and R30 is 22 kΩ** (were 100 k/10 k and 100 k). The IO9 ratio is unchanged (1/11). Leakage through D12 on USB-only power no longer lifts VIN enough to switch off the USB 5 V path or show a phantom jack voltage.
+- **R42, 10 kΩ from IO40 to GND**, keeps SERVO1 low while the ESP32 is in reset.
+- **C42, 100 nF from EN to GND** at the module pin, against spurious resets.
+- **D17 is a PESD5V0S1BA** (15 pF) so the bus-servo line is fast enough for 1 Mbaud.
+- No bulk electrolytic was added on VM (no top-side space near the rail). Check VM with a scope during motor reversals at 24 V on the first boards.

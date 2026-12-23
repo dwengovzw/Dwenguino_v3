@@ -15,6 +15,7 @@ One-wire half-duplex TTL port, Waveshare style, powered straight from VIN.
 | J13 (PCB ref `BUS`) | HC-5264-3A, C2845815, 3 A | 5264 / Molex SPOX footprint, latch towards the board edge. Pin 1 DATA, 2 V+, 3 GND (Feetech order; Dynamixel also has V+ in the middle, so a reversed plug only swaps DATA and GND) |
 | R35 | 330 Ω 0603, C23138 | series resistor IO41 → BUS_DATA |
 | R34 | 2.2 kΩ 0603, C4190 | pull-up BUS_DATA → 3V3 |
+| D17 | PESD5V0S1BA, C5180216, SOD-323 | ESD diode on IO41, 15 pF typ (was SD05, up to 300 pF, too slow for 1 Mbaud) |
 | Q1 | AP40P04Q, C5443650 (was AO3401A) | reverse-polarity PMOS, -40 V, ≤13 mΩ, -30 A, PDFN3x3 |
 
 - **Data:** IO41, shared with SERVO2 (the SERVO2 buffer U11 still drives the SERVO2 header, so it
